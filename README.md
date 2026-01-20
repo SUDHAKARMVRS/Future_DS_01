@@ -83,7 +83,9 @@ The Power BI dashboard includes:
 # 📷 Screenshot
 <img width="1920" height="1008" alt="Screenshot 2026-01-12 183956" src="https://github.com/user-attachments/assets/07a2f629-0b20-4afa-8ead-f72f179577ab" />
 
-
+---
 # Author
-Sudhakar M
+**Sudhakar M**
 📫https://www.linkedin.com/in/sudhakar-m-657ba787/ 📧 sudhakar.mvrs@gmail.com
+
+---
